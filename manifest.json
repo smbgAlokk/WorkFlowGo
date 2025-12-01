@@ -1,0 +1,21 @@
+{
+  "short_name": "WorkFlowGo",
+  "name": "WorkFlowGo",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192.png/E40000/FFFFFF?text=WFG",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512.png/E40000/FFFFFF?text=WFG",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#E40000",
+  "background_color": "#F9FAFB",
+  "orientation": "portrait"
+}
